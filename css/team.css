@@ -1,0 +1,93 @@
+/* Team section background */
+.team {
+  background-color: #f4f4fd;
+}
+
+/* Team section heading */
+.team-title {
+  font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #2e2f42;
+  margin-bottom: 72px;
+}
+
+/* Individual team card */
+.team-item {
+  background-color: #ffffff;
+  width: calc((100% - 72px) / 4);
+  border-radius: 0 0 4px 4px;
+  box-shadow:
+    0px 2px 1px rgba(46, 47, 66, 0.08),
+    0px 1px 6px rgba(46, 47, 66, 0.08),
+    0px 1px 1px rgba(46, 47, 66, 0.16);
+}
+
+/* Team member name */
+.team-item-title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #2e2f42;
+  margin-bottom: 8px;
+}
+
+/* Team member position */
+.team-item-text {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #434455;
+}
+
+/* Team cards layout */
+.team-list {
+  display: flex;
+  gap: 24px;
+}
+
+/* Text and social links area inside a card */
+.team-item-content {
+  padding: 32px 16px;
+}
+
+/* Team member photo */
+.team-image {
+  display: block;
+  width: 100%;
+}
+
+/* Social media icons list */
+.socials-list {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 8px;
+}
+
+/* Social media link */
+.socials-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #4d5ae5;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Social media link hover and focus states */
+.socials-link:hover,
+.socials-link:focus {
+  background-color: #404bbf;
+}
+
+/* Social media SVG icons */
+.socials-icon {
+  fill: #f4f4fd;
+}

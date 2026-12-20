@@ -1,0 +1,65 @@
+/* Footer section */
+.footer {
+  padding: 100px 0;
+  background-color: #2e2f42;
+}
+
+/* Footer logo */
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 16px;
+  font-family: 'Raleway', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.33;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #f4f4fd;
+}
+
+/* Accent color for the first part of the logo */
+.footer-logo span {
+  color: #4d5ae5;
+}
+
+/* Footer description */
+.footer-text {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #f4f4fd;
+}
+
+/* Footer left section */
+.footer-left {
+  max-width: 264px;
+  margin-right: 120px;
+}
+
+/* Footer content layout */
+.footer .container {
+  display: flex;
+  align-items: flex-start;
+}
+
+/* Footer social media title */
+.footer-social-title {
+  margin-bottom: 16px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+
+/* Footer social media list */
+.footer-right .socials-list {
+  gap: 16px;
+  margin-top: 0;
+}
+
+/* Footer social media link */
+.footer .socials-link:hover,
+.footer .socials-link:focus {
+  background-color: #31d0aa;
+}
