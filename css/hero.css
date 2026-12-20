@@ -1,4 +1,4 @@
-/* Hero section */
+
 .hero {
   background-image:
     linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
@@ -11,7 +11,7 @@
   margin: 0 auto;
 }
 
-/* Main page heading */
+
 .hero-title {
   max-width: 496px;
   font-size: 56px;
@@ -22,7 +22,7 @@
   margin: 0 auto 48px;
 }
 
-/* Main call-to-action button */
+
 .hero-button {
   display: block;
   padding: 16px 32px;
@@ -40,7 +40,7 @@
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
 }
 
-/* Button interaction states */
+
 .hero-button:hover,
 .hero-button:focus,
 .hero-button:active {

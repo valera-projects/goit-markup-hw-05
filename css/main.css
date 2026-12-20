@@ -1,14 +1,23 @@
-/* Shared base styles */
+/* Base styles */
 @import './common.css';
-/* Header */
+
+/* Header section */
 @import './header.css';
-/* Hero */
+
+/* Hero section */
 @import './hero.css';
-/* Features */
+
+/* Features section */
 @import './features.css';
-/* Team */
+
+/* Team section */
 @import './team.css';
-/* Portfolio */
+
+/* Portfolio section */
 @import './portfolio.css';
-/* Footer */
+
+/* Footer section */
 @import './footer.css';
+
+/* Modal section */
+@import './modal.css';

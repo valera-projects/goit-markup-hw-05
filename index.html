@@ -111,7 +111,7 @@
               </div>
               <h3 class="features-item-title">Diligence</h3>
               <p class="features-item-text">
-                Research and confirm brands with the strongest digital growth
+                Research and confirm brands that present the strongest digital growth
                 opportunities and minimize risk.
               </p>
             </li>
@@ -529,7 +529,6 @@
             digital marketing & growth solutions.
           </p>
         </div>
-        <!-- Footer social media -->
         <div class="footer-right">
           <p class="footer-social-title">Social media</p>
           <ul class="socials-list">
@@ -563,7 +562,121 @@
             </li>
           </ul>
         </div>
+        <div class="footer-subscribe">
+          <p class="footer-subscribe-title">Subscribe</p>
+          <form class="footer-subscribe-form">
+            <label class="footer-subscribe-label">
+              <input
+                class="footer-subscribe-input"
+                type="email"
+                name="user-email"
+                id="user-email"
+                placeholder="E-mail"
+              />
+            </label>
+            <button class="footer-subscribe-button" type="submit">
+              Subscribe
+              <svg width="24" height="20" fill="#ffffff">
+                <use href="./images/icons.svg#icon-send"></use>
+              </svg>
+            </button>
+          </form>
+        </div>
       </div>
     </footer>
+    <div class="backdrop">
+      <div class="modal">
+        <button class="modal-close" type="button">
+          <svg width="8" height="8" fill="#2E2F42">
+            <use href="./images/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+
+        <p class="modal-title">Leave your contacts and we will call you back</p>
+        <form class="modal-form">
+          <div class="modal-fields">
+            <div class="modal-text-fields">
+              <div class="modal-field">
+                <label class="modal-label" for="user-name">Name</label>
+                <div class="modal-input-wrap">
+                  <svg class="modal-person-icon" width="12" height="12" fill="#2E2F42">
+                    <use href="./images/icons.svg#icon-person"></use>
+                  </svg>
+                  <input
+                    class="modal-input"
+                    type="text"
+                    name="user-name"
+                    id="user-name"
+                    autofocus
+                  />
+                </div>
+              </div>
+
+              <div class="modal-field">
+                <label class="modal-label" for="user-phone">Phone</label>
+                <div class="modal-input-wrap">
+                  <svg class="modal-phone-icon" width="13" height="13" fill="#2E2F42">
+                    <use href="./images/icons.svg#icon-phone"></use>
+                  </svg>
+                  <input
+                    class="modal-input"
+                    type="tel"
+                    name="user-phone"
+                    id="user-phone"
+                  />
+                </div>
+              </div>
+
+              <div class="modal-field">
+                <label class="modal-label" for="user-email-modal">Email</label>
+                <div class="modal-input-wrap">
+                  <svg class="modal-email-icon" width="15" height="12" fill="#2E2F42">
+                    <use href="./images/icons.svg#icon-email"></use>
+                  </svg>
+                  <input
+                    class="modal-input"
+                    type="email"
+                    name="user-email"
+                    id="user-email-modal"
+                  />
+                </div>
+              </div>
+              <div class="modal-field">
+                <label class="modal-label" for="user-comment">Comment</label>
+                <textarea
+                  class="modal-textarea"
+                  name="user-comment"
+                  id="user-comment"
+                  placeholder="Text input"
+                ></textarea>
+              </div>
+            </div>
+            <div class="modal-agreement">
+              <input
+                class="modal-checkbox visually-hidden"
+                type="checkbox"
+                name="user-privacy"
+                id="user-privacy"
+                value="true"
+              />
+
+              <label class="modal-agreement-label" for="user-privacy">
+                <span class="modal-checkbox-custom">
+                  <svg width="10" height="8" fill="#F4F4FD">
+                    <use href="./images/icons.svg#icon-check"></use>
+                  </svg>
+                </span>
+
+                <span>
+                  I accept the terms and conditions of the
+                  <a class="modal-agreement-link" href="#">Privacy Policy</a>
+                </span>
+              </label>
+            </div>
+          </div>
+          <button class="modal-submit-button" type="submit">Send</button>
+        </form>
+      </div>
+    </div>
   </body>
 </html>
